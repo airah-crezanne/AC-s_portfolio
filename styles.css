@@ -151,7 +151,7 @@ section p {
 section p:last-child {
   margin-bottom: 0;
 }
-#about p {
+section#about p {
     margin-bottom: 16px;
     text-align: justify;
 }
