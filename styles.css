@@ -264,63 +264,46 @@ section#contact > p {
 }
 
 .contact-container {
-  background-color: #FFE9E9;
-  border: 1px solid #EEAFBC;
-  border-radius: 16px;
-  padding: 28px;
+  background-color: rgba(255, 233, 233, 0.35);
+  border: 1.5px solid #EEAFBC;
+  border-radius: 20px;
+  padding: 28px 36px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  box-shadow: inset 0 2px 8px rgba(52, 49, 50, 0.04);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.contact-container p {
+  margin-bottom: 0;
+  min-width: 0;
 }
 
 .contact-btn {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 14px;
-  aspect-ratio: 1 / 1;
-  background-color: #FDF1F2;
+  width: 100%;
+  height: 82px;
+  background-color: #F4D6DC;
   color: #343132;
   text-decoration: none;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.5px;
-  padding: 20px;
-  border: 1.5px solid #EEAFBC;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px rgba(52, 49, 50, 0.06);
-  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.contact-btn svg {
-  color: #D47A90;
-  transition: transform 0.25s ease, color 0.25s ease;
+  padding: 12px 10px;
+  border: 2px solid #D47A90;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px rgba(52, 49, 50, 0.08);
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .contact-btn:hover {
-  transform: translateY(-5px);
+  transform: translateY(-3px);
   background-color: #D47A90;
-  border-color: #D47A90;
   color: #FFFFFF;
-  box-shadow: 0 10px 22px rgba(212, 122, 144, 0.28);
-}
-
-.contact-btn:hover svg {
-  color: #FFFFFF;
-  transform: scale(1.1);
-}
-
-footer {
-  text-align: center;
-  font-size: 14px;
-  color: #343132;
-  border-top: 1px solid #EEAFBC;
-  max-width: 1060px;
-  margin: 0 auto;
-  padding: 28px 24px;
+  box-shadow: 0 8px 18px rgba(212, 122, 144, 0.28);
 }
 
 @media (max-width: 767px) {
@@ -334,8 +317,25 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  section#contact {
+    padding: 32px 20px;
+  }
+
   .contact-container {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .contact-btn {
+    height: 70px;
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+}
+
+@media (max-width: 400px) {
+  .contact-container {
+    grid-template-columns: 1fr;
   }
 }
