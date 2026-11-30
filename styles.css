@@ -151,10 +151,7 @@ section p {
 section p:last-child {
   margin-bottom: 0;
 }
-section#about p {
-    margin-bottom: 16px;
-    text-align: justify;
-}
+
 section#skills {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -252,72 +249,62 @@ section#skills li:hover::before {
 
 section#contact {
   text-align: center;
+  background-color: #F4D6DC;
+  padding: 40px 36px;
 }
 
 section#contact h2 {
-  border-bottom: none;
-  padding-bottom: 0;
-  margin-bottom: 10px;
+  text-align: center;
+  border-bottom: 2px solid #EEAFBC;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
 }
 
 section#contact > p {
-  max-width: 560px;
+  max-width: 640px;
   margin: 0 auto 28px;
   color: #343132;
 }
 
 .contact-container {
-    border: 2px solid #EEAFBC;
-    border-radius: 16px;
-    padding: 24px;
-    margin-top: 16px;
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 30px;
-    flex-wrap: wrap;
+  background-color: rgba(255, 233, 233, 0.35);
+  border: 1.5px solid #EEAFBC;
+  border-radius: 20px;
+  padding: 28px 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.contact-container p {
+  margin-bottom: 0;
 }
 
 .contact-btn {
-    flex: 1;
-    width: 150px;
-    height: auto;
-    background-color: #F4D6DC;
-    border: 2px solid #D47A90;
-    border-radius: 16px;
-    padding: 24px 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    text-align: center;
-    text-decoration: none;
-    color: #343132;
-    font-family: 'Poppins', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    word-break: break-all;
-    box-shadow: 0 6px 16px rgba(52, 49, 50, 0.2);
-    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
-}
-
-.contact-btn svg {
-    color: #D47A90;
-    transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 82px;
+  background-color: #F4D6DC;
+  color: #343132;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  padding: 16px;
+  border: 2px solid #D47A90;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px rgba(52, 49, 50, 0.08);
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .contact-btn:hover {
-    background-color: #D47A90;
-    color: #FFFFFF;
-    transform: translateY(-4px);
-}
-
-.contact-btn:hover svg {
-    color: #FFFFFF;
-}
-#contact > p {
-    text-align: center;
+  transform: translateY(-3px);
+  background-color: #D47A90;
+  color: #FFFFFF;
+  box-shadow: 0 8px 18px rgba(212, 122, 144, 0.28);
 }
 
 footer {
@@ -344,5 +331,6 @@ footer {
   .contact-container {
     grid-template-columns: repeat(2, 1fr);
     padding: 20px;
+    gap: 16px;
   }
 }
