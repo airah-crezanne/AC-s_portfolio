@@ -146,13 +146,14 @@ section h2 {
 
 section p {
   margin-bottom: 16px;
-  text-align: justify;
 }
 
 section p:last-child {
   margin-bottom: 0;
 }
-
+section#about p {
+  text-align: justify;
+}
 section#skills {
   display: grid;
   grid-template-columns: 1fr 1fr;
