@@ -146,6 +146,7 @@ section h2 {
 
 section p {
   margin-bottom: 16px;
+  text-align: justify;
 }
 
 section p:last-child {
