@@ -249,62 +249,68 @@ section#skills li:hover::before {
 
 section#contact {
   text-align: center;
-  background-color: #F4D6DC;
-  padding: 40px 36px;
 }
 
 section#contact h2 {
-  text-align: center;
-  border-bottom: 2px solid #EEAFBC;
-  padding-bottom: 16px;
-  margin-bottom: 20px;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 10px;
 }
 
 section#contact > p {
-  max-width: 640px;
+  max-width: 560px;
   margin: 0 auto 28px;
   color: #343132;
 }
 
 .contact-container {
-  background-color: rgba(255, 233, 233, 0.35);
-  border: 1.5px solid #EEAFBC;
-  border-radius: 20px;
-  padding: 28px 36px;
+  background-color: #FFE9E9;
+  border: 1px solid #EEAFBC;
+  border-radius: 16px;
+  padding: 28px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-}
-
-.contact-container p {
-  margin-bottom: 0;
+  gap: 20px;
+  box-shadow: inset 0 2px 8px rgba(52, 49, 50, 0.04);
 }
 
 .contact-btn {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 82px;
-  background-color: #F4D6DC;
+  gap: 14px;
+  aspect-ratio: 1 / 1;
+  background-color: #FDF1F2;
   color: #343132;
   text-decoration: none;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.8px;
-  padding: 16px;
-  border: 2px solid #D47A90;
-  border-radius: 18px;
-  box-shadow: 0 4px 10px rgba(52, 49, 50, 0.08);
-  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  letter-spacing: 0.5px;
+  padding: 20px;
+  border: 1.5px solid #EEAFBC;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(52, 49, 50, 0.06);
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-btn svg {
+  color: #D47A90;
+  transition: transform 0.25s ease, color 0.25s ease;
 }
 
 .contact-btn:hover {
-  transform: translateY(-3px);
+  transform: translateY(-5px);
   background-color: #D47A90;
+  border-color: #D47A90;
   color: #FFFFFF;
-  box-shadow: 0 8px 18px rgba(212, 122, 144, 0.28);
+  box-shadow: 0 10px 22px rgba(212, 122, 144, 0.28);
+}
+
+.contact-btn:hover svg {
+  color: #FFFFFF;
+  transform: scale(1.1);
 }
 
 footer {
@@ -331,6 +337,5 @@ footer {
   .contact-container {
     grid-template-columns: repeat(2, 1fr);
     padding: 20px;
-    gap: 16px;
   }
 }
